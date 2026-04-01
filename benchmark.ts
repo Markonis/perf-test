@@ -8,7 +8,7 @@ const instance = autocannon({
   url,
   connections: 10, // default
   pipelining: 1, // default
-  duration: 10 // default
+  duration: 45
 }, (err: any, result: any) => {
   if (err) {
     console.error("Benchmark failed:", err);
